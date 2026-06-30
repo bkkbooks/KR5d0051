@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5d0051/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 无能子原序无能子余忘形友也少愽學寡欲長於窮理盡性以至於命黄巢亂避地流轉不常所處凍餒淡如也光啓三年天子在褒四方猶兵旡能子寓於左輔景氏民舍自晦也民舍之陋雜處其間循循如也晝好卧不寐卧則筆札一二紙興則懐之而不余示自仲春壬申至季春己亥盈數十紙卷而囊之似有所著者余竊得之多記所傳所見或嘗與昆弟朋友問答之言其㫖歸於明自然之理極性命之端自然旡作性命旡欲是以略禮教而外世務焉知之者不待喻而信不知者能旡罪乎余因析為品目凡三十四篇編上中下三卷自與知之者共之爾余蓋具審旡能子行止中藏故不述其姓名㳺宦焉
+  hash: sha256:4f883900b3ed9079bdca20dc1c9eca33d5b492a7856d530f067929e50cfaa988
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5d0051_WYG_000-1a, image: WYG1059/WYG1059-0567a.png}
+metadata:
+  title: 無能子
+  edition:
+    short: WYG
+    label: 【四部全書・文淵閣】
+  date: '2015-08-29 11:25:31.130056'
+  source:
+    repository: kanripo
+    path: KR5d0051/KR5d0051_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:7e61211d315b136459f505d1d9e1f4b0b36493c2943c41e3591c9c366cf9cfbe
