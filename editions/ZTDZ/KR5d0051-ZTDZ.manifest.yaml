@@ -21,12 +21,12 @@ entity_encoding:
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 assets:
   parts:
-  - {seq: 0, filename: KR5d0051_000-ZTDZ.yaml, hash: 'sha256:ef6d04c2c8a6cd73894eab19a6c2fa7e105ba0e0a14584651b7f9d3ee52aa1a2'}
+  - {seq: 0, filename: KR5d0051_000-ZTDZ.yaml, hash: 'sha256:3dcb3bf07090e2229f0ca92e6fefc100d3d078618d5e01a549b484d33bd15edb'}
   - {seq: 1, filename: KR5d0051_001-ZTDZ.yaml, hash: 'sha256:6d007aaaedba8af3cf8ff1ce6deb88181806bc5c05a389e41af65653d67f65ab'}
   - {seq: 2, filename: KR5d0051_002-ZTDZ.yaml, hash: 'sha256:e0d1e8216e53c16d9016dbf0bffbc595ea165b6639318d165b31c4ee47cdaf2e'}
   - {seq: 3, filename: KR5d0051_003-ZTDZ.yaml, hash: 'sha256:6e331b82be6b07f2c6f356641382fe03705af1deac3ffa8e79764e73e3bae795'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5d0051_000-ZTDZ.markers.yaml, hash: 'sha256:b7ef3d084d08b14383f4a5c1d284df6438cfc56dd028ca3414eba50dee0c78f2'}
+  - {seq: 0, role: markers, filename: assets/KR5d0051_000-ZTDZ.markers.yaml, hash: 'sha256:c24b832ed3e533d6cde2988f697624e1d727e8f2828a7ec4942cdd3c8ac674c4'}
   - {seq: 1, role: markers, filename: assets/KR5d0051_001-ZTDZ.markers.yaml, hash: 'sha256:1d79104f1f18ea680aef0152a9be513339eb5e3a35c57c839fa96cee3457d6df'}
   - {seq: 2, role: markers, filename: assets/KR5d0051_002-ZTDZ.markers.yaml, hash: 'sha256:35c70b479e8ee8fd30c4291dadf8829e9d8bc55ee63a4b6ed13be663665d1825'}
   - {seq: 3, role: markers, filename: assets/KR5d0051_003-ZTDZ.markers.yaml, hash: 'sha256:a4c0f7769dcb94b236db5606cca1c93d1693558c1fe4faba4fed8a51e966986e'}
@@ -36,8 +36,8 @@ table_of_contents:
     marker_id: KR5d0051_SJB_000-210707a
     span:
     - body
-    - 0
-    - 165
+    - 241
+    - 406
   label: juan 000
   type: section
   level: 1
@@ -71,4 +71,4 @@ table_of_contents:
   label: juan 003
   type: section
   level: 1
-hash: sha256:7bca13d3839efab3893688268230cc1f6b038ccb9690ddfaa6ba8bf710872239
+hash: sha256:d05ed47415921ac28ab9a930e828c3750086deea0350702176734315524310e2
